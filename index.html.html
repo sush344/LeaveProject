@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Leave System</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+
+.container{
+
+    width:500px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px gray;
+
+}
+
+
+h1{
+    color:#667eea;
+}
+
+
+input,textarea{
+
+    width:90%;
+    padding:12px;
+    margin:8px;
+    border-radius:8px;
+    border:1px solid #ccc;
+
+}
+
+
+textarea{
+
+    height:80px;
+
+}
+
+
+button{
+
+    background:#667eea;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:25px;
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    background:#764ba2;
+
+}
+
+
+a{
+
+    text-decoration:none;
+
+}
+
+
+.box{
+
+    margin-top:20px;
+    padding:15px;
+    background:#f2f2f2;
+    border-radius:10px;
+
+}
+
+
+.step{
+
+    display:none;
+}
+
+
+.step:target{
+
+    display:block;
+
+}
+
+
+.success{
+
+    background:#e8f5e9;
+    color:green;
+    padding:15px;
+    border-radius:10px;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>Smart Leave System</h1>
+
+<p>
+Student Leave Approval Management System
+</p>
+
+
+
+<!-- Student Leave Form -->
+
+<div id="student">
+
+
+<input type="text" placeholder="Student Name">
+
+<input type="email" placeholder="Student Email">
+
+
+<input type="email" placeholder="Mentor Email ID">
+
+
+<input type="tel" placeholder="Parent Phone Number">
+
+
+<textarea placeholder="Leave Reason"></textarea>
+
+
+<br><br>
+
+
+<a href="#mentor">
+
+<button>
+Send Leave Request To Mentor
+</button>
+
+</a>
+
+</div>
+
+
+
+<!-- Mentor Approval -->
+
+<div id="mentor" class="step">
+
+
+<h2>Mentor Approval</h2>
+
+
+<p>
+Leave request received from student email.
+</p>
+
+
+<p>
+Mentor contacts parent for confirmation.
+</p>
+
+
+<a href="#parent">
+
+<button>
+Call Parent & Request Approval
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+<!-- Parent Approval -->
+
+<div id="parent" class="step">
+
+
+<h2>Parent Approval</h2>
+
+
+<p>
+Parent approval required for leave request.
+</p>
+
+
+<a href="#hod">
+
+<button>
+Parent Approved
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+<!-- HOD Approval -->
+
+<div id="hod" class="step">
+
+
+<h2>HOD Verification</h2>
+
+
+<p>
+
+Approved request forwarded directly to HOD email.
+
+</p>
+
+
+<a href="#principal">
+
+<button>
+Send To Principal For Approval
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+<!-- Principal Approval -->
+
+<div id="principal" class="step">
+
+
+<h2>Principal Approval</h2>
+
+
+<p>
+
+Leave request received from HOD.
+
+</p>
+
+
+<a href="#success">
+
+<button>
+Approve Leave
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+<!-- Final Message -->
+
+
+<div id="success" class="step">
+
+
+<div class="success">
+
+<h3>
+Leave Applied Successfully
+</h3>
+
+
+<p>
+
+Student leave request completed.
+
+<br><br>
+
+Flow:
+
+<br>
+
+Student Email → Mentor → Parent Approval → HOD Email → Principal Approval
+
+<br><br>
+
+Final approval status updated.
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</body>
+
+</html>
